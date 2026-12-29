@@ -47,3 +47,53 @@ li {
     border-radius: 5px;
     list-style-position: inside;
 }
+
+/* Professional Dashboard Header */
+
+.main-header {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    background-color: #123b2a;
+    color: white;
+    padding: 25px;
+    border-radius: 10px;
+    margin-bottom: 25px;
+}
+
+.logo {
+    background-color: white;
+    color: #123b2a;
+    font-size: 28px;
+    font-weight: bold;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+.header-text h1 {
+    background: none;
+    padding: 0;
+    margin-bottom: 8px;
+}
+
+.header-text p {
+    color: #dceee4;
+}
+
+.dashboard {
+    max-width: 1200px;
+    margin: auto;
+}
+
+.welcome-section {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    margin-bottom: 25px;
+}
+
+.modules-section {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+}
