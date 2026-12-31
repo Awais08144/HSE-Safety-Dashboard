@@ -55,6 +55,91 @@
 
 </section>
 
+<!-- Incident Management Module -->
+
+<section class="incident-section">
+
+    <div class="section-heading">
+        <h2>Incident Management</h2>
+        <p>Report and monitor workplace incidents.</p>
+    </div>
+
+    <div class="incident-form-card">
+
+        <h3>Report a New Incident</h3>
+
+        <form id="incidentForm">
+
+            <div class="form-grid">
+
+                <div class="form-group">
+                    <label for="incidentDate">Incident Date</label>
+                    <input
+                        type="date"
+                        id="incidentDate"
+                        required>
+                </div>
+
+                <div class="form-group">
+                    <label for="incidentLocation">Location</label>
+                    <input
+                        type="text"
+                        id="incidentLocation"
+                        placeholder="Enter incident location"
+                        required>
+                </div>
+
+                <div class="form-group">
+                    <label for="incidentType">Incident Type</label>
+                    <select id="incidentType" required>
+                        <option value="">Select incident type</option>
+                        <option>Injury</option>
+                        <option>Near Miss</option>
+                        <option>Property Damage</option>
+                        <option>Environmental Incident</option>
+                        <option>Fire</option>
+                        <option>Vehicle Incident</option>
+                        <option>Other</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="incidentSeverity">Severity</label>
+                    <select id="incidentSeverity" required>
+                        <option value="">Select severity</option>
+                        <option>Low</option>
+                        <option>Medium</option>
+                        <option>High</option>
+                        <option>Critical</option>
+                    </select>
+                </div>
+
+                <div class="form-group full-width">
+                    <label for="incidentDescription">
+                        Incident Description
+                    </label>
+                    <textarea
+                        id="incidentDescription"
+                        rows="5"
+                        placeholder="Describe what happened..."
+                        required></textarea>
+                </div>
+
+            </div>
+
+            <button type="submit" disabled>
+                Submit Incident
+            </button>
+
+            <p class="form-note">
+                Submission functionality will be added in the next lesson.
+            </p>
+
+        </form>
+
+    </div>
+
+</section>
         <section class="modules-section">
             <h2>Safety Management Modules</h2>
 
