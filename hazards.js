@@ -20,16 +20,17 @@ function displayHazards() {
 
         const row = document.createElement("tr");
 
-        const values = [
-            hazard.id,
-            hazard.date,
-            hazard.location,
-            hazard.category,
-            hazard.risk,
-            hazard.action,
-            hazard.responsible,
-            hazard.status
-        ];
+       const values = [
+    hazard.id,
+    hazard.date,
+    hazard.location,
+    hazard.category,
+    hazard.description,
+    hazard.risk,
+    hazard.action,
+    hazard.responsible,
+    hazard.status
+];
 
         values.forEach(function(value) {
 
