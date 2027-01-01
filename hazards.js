@@ -11,6 +11,7 @@ let hazards = JSON.parse(
     localStorage.getItem("hseHazards") || "[]"
 );
 
+
 // Display hazard records
 function displayHazards() {
 
