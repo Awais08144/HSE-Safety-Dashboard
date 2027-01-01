@@ -20,7 +20,7 @@ function displayHazards() {
 
         const row = document.createElement("tr");
 
-       const values = [
+const values = [
     hazard.id,
     hazard.date,
     hazard.location,
