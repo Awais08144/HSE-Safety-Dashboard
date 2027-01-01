@@ -44,9 +44,9 @@
     </div>
 
     <div class="stat-card">
-        <h3>Open Hazards</h3>
-        <p>0</p>
-    </div>
+    <h3>Open Hazards</h3>
+    <p id="openHazardsCount">0</p>
+</div>
 
     <div class="stat-card">
         <h3>Inspections</h3>
@@ -168,6 +168,138 @@
 
 </section>
         <section class="modules-section">
+            
+<!-- Hazard Identification Module -->
+
+<section class="incident-section">
+
+    <div class="section-heading">
+        <h2>Hazard Identification & Tracking</h2>
+        <p>Identify workplace hazards and monitor corrective actions.</p>
+    </div>
+
+    <div class="incident-form-card">
+
+        <h3>Register a New Hazard</h3>
+
+        <form id="hazardForm">
+
+            <div class="form-grid">
+
+                <div class="form-group">
+                    <label for="hazardDate">Identification Date</label>
+                    <input type="date" id="hazardDate" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="hazardLocation">Location</label>
+                    <input type="text" id="hazardLocation"
+                    placeholder="Enter worksite location" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="hazardCategory">Hazard Category</label>
+                    <select id="hazardCategory" required>
+                        <option value="">Select category</option>
+                        <option>Physical</option>
+                        <option>Chemical</option>
+                        <option>Biological</option>
+                        <option>Ergonomic</option>
+                        <option>Electrical</option>
+                        <option>Fire & Explosion</option>
+                        <option>Vehicle & Transportation</option>
+                        <option>Environmental</option>
+                        <option>Other</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="hazardRisk">Risk Level</label>
+                    <select id="hazardRisk" required>
+                        <option value="">Select risk level</option>
+                        <option>Low</option>
+                        <option>Medium</option>
+                        <option>High</option>
+                        <option>Critical</option>
+                    </select>
+                </div>
+
+                <div class="form-group full-width">
+                    <label for="hazardDescription">
+                        Hazard Description
+                    </label>
+                    <textarea id="hazardDescription"
+                    rows="4"
+                    placeholder="Describe the identified hazard..."
+                    required></textarea>
+                </div>
+
+                <div class="form-group full-width">
+                    <label for="hazardAction">
+                        Corrective / Control Action
+                    </label>
+                    <textarea id="hazardAction"
+                    rows="4"
+                    placeholder="Describe the required control measures..."
+                    required></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="hazardResponsible">
+                        Responsible Person
+                    </label>
+                    <input type="text" id="hazardResponsible"
+                    placeholder="Enter responsible person's name"
+                    required>
+                </div>
+
+            </div>
+
+            <button type="submit">
+                Register Hazard
+            </button>
+
+            <p class="form-note">
+                Learning prototype: records are stored in this browser only.
+            </p>
+
+        </form>
+
+    </div>
+
+</section>
+
+<!-- Hazard Records -->
+
+<section class="incident-section">
+
+    <h2>Hazard Register</h2>
+
+    <div class="table-container">
+
+        <table class="incident-table">
+
+            <thead>
+                <tr>
+                    <th>Hazard ID</th>
+                    <th>Date</th>
+                    <th>Location</th>
+                    <th>Category</th>
+                    <th>Risk</th>
+                    <th>Corrective Action</th>
+                    <th>Responsible Person</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+
+            <tbody id="hazardTable"></tbody>
+
+        </table>
+
+    </div>
+
+</section>
+
             <h2>Safety Management Modules</h2>
 
             <ul>
@@ -181,5 +313,6 @@
 
     </main>
 <script src="app.js"></script>
+    <script src="hazards.js"></script>
 </body>
 </html>
