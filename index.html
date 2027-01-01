@@ -34,9 +34,9 @@
 <section class="statistics-section">
 
     <div class="stat-card">
-        <h3>Total Incidents</h3>
-        <p>0</p>
-    </div>
+    <h3>Total Incidents</h3>
+    <p id="totalIncidents">0</p>
+</div>
 
     <div class="stat-card">
         <h3>Near Misses</h3>
@@ -63,6 +63,33 @@
         <h2>Incident Management</h2>
         <p>Report and monitor workplace incidents.</p>
     </div>
+
+<section class="incident-section">
+
+    <h2>Reported Incident Records</h2>
+
+    <div class="table-container">
+
+        <table class="incident-table">
+
+            <thead>
+                <tr>
+                    <th>Date</th>
+                    <th>Location</th>
+                    <th>Type</th>
+                    <th>Severity</th>
+                    <th>Description</th>
+                </tr>
+            </thead>
+
+            <tbody id="incidentTable">
+            </tbody>
+
+        </table>
+
+    </div>
+
+</section>
 
     <div class="incident-form-card">
 
@@ -127,13 +154,13 @@
 
             </div>
 
-            <button type="submit" disabled>
-                Submit Incident
-            </button>
+            <button type="submit">
+    Submit Incident
+</button>
 
             <p class="form-note">
-                Submission functionality will be added in the next lesson.
-            </p>
+    Prototype: records are saved in this browser only.
+</p>
 
         </form>
 
