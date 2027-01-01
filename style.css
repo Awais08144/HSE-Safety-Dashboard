@@ -235,3 +235,33 @@ li {
         grid-column: auto;
     }
 }
+
+/* Incident Records Table */
+
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+    margin-top: 20px;
+}
+
+.incident-table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+.incident-table th,
+.incident-table td {
+    border: 1px solid #dce7e0;
+    padding: 12px;
+    text-align: left;
+}
+
+.incident-table th {
+    background-color: #123b2a;
+    color: white;
+}
+
+.incident-table tr:nth-child(even) {
+    background-color: #f2f5f8;
+}
